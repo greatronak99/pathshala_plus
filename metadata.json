@@ -1,0 +1,7 @@
+{
+  "name": "EduChain ERP - Professional School & College Management",
+  "description": "A comprehensive, enterprise-grade educational management system featuring isolated School and College environments, complex fee management, academic enrollment, and professional A4 document generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
